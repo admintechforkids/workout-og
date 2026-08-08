@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #1a1a1a;
+  color: #111;
+}
+
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.tagline {
+  margin: 0 0 4px;
+  color: #9a9a9a;
+  font-size: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  color: #e8e8e8;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 6px 0 28px;
+  color: #b0b0b0;
+  font-size: 16px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: stretch;
+  margin-bottom: 28px;
+}
+
+.add-form input {
+  flex: 1;
+  max-width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background: #fff;
+  color: #111;
+}
+
+.add-form input:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 1px;
+}
+
+.add-btn {
+  border: 0;
+  border-radius: 4px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+.divider {
+  border: 0;
+  border-top: 2px solid #666;
+  width: 48px;
+  margin: 0 auto 28px;
+}
+
+.task-list {
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+}
+
+.task-card {
+  width: 100%;
+  max-width: 320px;
+  background: #f5e86a;
+  border-radius: 4px;
+  padding: 28px 20px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.task-card.done .task-title {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.task-title {
+  margin: 0 0 18px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.task-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.done-btn,
+.delete-btn {
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+
+.done-btn {
+  background: #22c55e;
+}
+
+.done-btn:hover:not(:disabled) {
+  background: #16a34a;
+}
+
+.done-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.delete-btn {
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
